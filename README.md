@@ -4,7 +4,7 @@ A browser-based ambient instrument. Slow sound, drifting light, a tactile XY pad
 
 ## Live demo
 
-`https://<username>.github.io/<repo>/`
+https://drugaddictface.github.io/blue./
 
 ## Features
 
